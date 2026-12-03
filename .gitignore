@@ -1,0 +1,9 @@
+build/
+*.log
+__pycache__/
+data/*.m3u
+data/*.jsonl
+data/playlists.txt
+data/countries.json
+data/flags_es.json
+data/catalog.json
